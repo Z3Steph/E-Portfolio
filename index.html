@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Zarian Stephens</title>
+  <script>
+    try {
+      document.documentElement.classList.toggle('dark', localStorage.getItem('theme') === 'dark');
+    } catch { /* Use the light palette when storage is unavailable. */ }
+  </script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap masthead"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">ZS</span>Zarian Stephens</a>
+<nav aria-label="Main navigation"><a href="index.html" aria-current="page">Portfolio</a><a href="about.html">About</a></nav>
+<div class="contact"><a href="mailto:zmichaelsteph@gmail.com">zmichaelsteph@gmail.com</a><a href="tel:+18652109569">(865) 210-9569</a></div>
+<div class="controls"><button id="theme" type="button" aria-label="Dark mode" aria-pressed="false"><span class="moon" aria-hidden="true">☾</span><span class="sun" aria-hidden="true">☼</span></button>
+<a class="button resume-action" href="Zarian%20Stephens%20Resum%C3%A9%20(Updated%2011_19_2026).pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+<a class="secondary linkedin" href="https://www.linkedin.com/in/zarian-stephens-94456221a" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div></div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow"><b></b> Systems architecture portfolio</p>
+<h1>Zarian <em>Stephens.</em></h1><p class="intro">Founder &amp; Lead Systems Architect</p><p class="summary">I build clinical AI, autonomous defense platforms, and the infrastructure that brings them to life.</p>
+<div class="actions"><a class="button" href="#projects">Explore platforms <span aria-hidden="true">↓</span></a><a class="secondary" href="about.html">About me <span aria-hidden="true">→</span></a></div></div><div class="art" aria-hidden="true"><div class="layers"><i style="--level:0"></i><i style="--level:1"></i><i style="--level:2"></i><i style="--level:3"></i><i style="--level:4"></i><i style="--level:5"></i></div></div></div></section>
+<section id="projects" class="wrap section"><div class="section-heading"><h2>Selected platforms</h2><span class="mono">04 projects</span></div>
+<div class="cards"><article class="card"><div class="card-top"><span class="glyph" aria-hidden="true">✚</span><span class="mono">Clinical AI</span></div>
+<h3>HyprLite AI</h3><p>Clinical decision support system built to support nurses, physicians, clinical auditors, and medical coders in rural areas.</p><a class="domain" href="https://hyprlite.ai" target="_blank" rel="noopener noreferrer">hyprlite.ai <span aria-hidden="true">↗</span></a></article>
+<article class="card"><div class="card-top"><span class="glyph" aria-hidden="true">◈</span><span class="mono">AI defense</span></div>
+<h3>Kuroda Dynamics</h3><p>Autonomous AI defense platform ("AI vs. AI") built to detect, contain, and disassemble rogue AI agents and malicious bots.</p><a class="domain" href="https://kurodadynamics.com" target="_blank" rel="noopener noreferrer">kurodadynamics.com <span aria-hidden="true">↗</span></a></article>
+<article class="card"><div class="card-top"><span class="glyph" aria-hidden="true">▤</span><span class="mono">Infrastructure</span></div>
+<h3>CastIronNews</h3><p>Full-stack news platform hosted alongside Surface Theory Co. on my custom-built bare-metal home server. I manage production deployments, databases, and redundant RAID storage for both sites.</p><a class="domain" href="https://castironnews.co" target="_blank" rel="noopener noreferrer">castironnews.co <span aria-hidden="true">↗</span></a></article>
+<article class="card"><div class="card-top"><span class="glyph" aria-hidden="true">▧</span><span class="mono">Environmental branding</span></div>
+<h3>Surface Theory Co.</h3><p>Commercial web platform showcasing architectural fabrication, environmental branding, and graphic installations. I deploy it alongside CastIronNews on the same RAID-backed home server.</p><a class="domain" href="https://surfacetheoryco.com" target="_blank" rel="noopener noreferrer">surfacetheoryco.com <span aria-hidden="true">↗</span></a></article></div></section>
+</main>
+<footer><div class="wrap footer"><strong>Zarian Stephens</strong><span>Cookeville, TN</span><a href="mailto:zmichaelsteph@gmail.com">Email</a><a href="https://www.linkedin.com/in/zarian-stephens-94456221a" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="Zarian%20Stephens%20Resum%C3%A9%20(Updated%2011_19_2026).pdf" target="_blank" rel="noopener noreferrer">Resume</a><small>© 2026 Zarian Stephens</small></div></footer>
+</body>
+</html>

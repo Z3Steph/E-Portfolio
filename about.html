@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Zarian Stephens</title>
+  <script>
+    try {
+      document.documentElement.classList.toggle('dark', localStorage.getItem('theme') === 'dark');
+    } catch { /* Use the light palette when storage is unavailable. */ }
+  </script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap masthead"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">ZS</span>Zarian Stephens</a>
+<nav aria-label="Main navigation"><a href="index.html">Portfolio</a><a href="about.html" aria-current="page">About</a></nav>
+<div class="contact"><a href="mailto:zmichaelsteph@gmail.com">zmichaelsteph@gmail.com</a><a href="tel:+18652109569">(865) 210-9569</a></div>
+<div class="controls"><button id="theme" type="button" aria-label="Dark mode" aria-pressed="false"><span class="moon" aria-hidden="true">☾</span><span class="sun" aria-hidden="true">☼</span></button>
+<a class="button resume-action" href="Zarian%20Stephens%20Resum%C3%A9%20(Updated%2011_19_2026).pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+<a class="secondary linkedin" href="https://www.linkedin.com/in/zarian-stephens-94456221a" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div></div></header>
+<main id="main">
+<section class="hero"><div class="wrap biography"><p class="eyebrow"><b></b> Background</p><h1>About <em>Zarian.</em></h1>
+<p class="intro">Founder, systems architect, and Eagle Scout in Cookeville, Tennessee.</p>
+<p>Watching my mother work long hours in healthcare shaped my interest in medical AI. I want to reduce the administrative burden on rural care teams so they have more time with patients.</p>
+<p>In my daily engineering work, I use AI assistants and local models to prototype and debug faster, while I make the architectural decisions and review changes for code quality and security.</p>
+<p>For my Eagle Scout project, I led the landscaping and installation of seating at our county’s Veterans’ Wall. That experience taught me how to coordinate people and see a project through to completion.</p></div></section>
+<div class="wrap section"><section><div class="section-heading"><h2>Experience</h2></div>
+<article class="role"><span class="mono">HyprLite AI LLC &amp; Kuroda Dynamics</span><div><h3>Founder &amp; Lead Systems Architect</h3><p>I lead the architecture of two AI platforms, one for rural clinical decision support and one for autonomous defense against rogue agents and malicious bots.</p></div></article>
+<article class="role"><span class="mono">ATS Innovation</span><div><h3>IT Specialist Intern</h3><p>I supported enterprise operations by troubleshooting hardware and software, managing IT infrastructure, and improving technical workflows.</p></div></article>
+<article class="role"><span class="mono">CastIronNews</span><div><h3>Full-stack development &amp; infrastructure</h3><p>I built the publication platform and the bare-metal home server that hosts both CastIronNews and Surface Theory Co. I manage full-stack deployments, production databases, and RAID storage redundancy for both sites.</p></div></article>
+<article class="role">
+  <span class="mono"><a href="https://surfacetheoryco.com" target="_blank" rel="noopener noreferrer">Surface Theory Co.</a></span>
+  <div>
+    <h3>Web Platform &amp; Digital Experience Developer</h3>
+    <p>I built the commercial site to showcase architectural fabrication, graphic installations, and brand production for retail and commercial spaces. I deploy it on the same self-managed, RAID-backed server as CastIronNews.</p>
+  </div>
+</article></section>
+<section class="subsection"><div class="section-heading"><h2>Core capabilities</h2></div><div class="capabilities"><article class="card"><h3>Systems architecture</h3><p>Designing AI platforms around clinical and security workflows.</p></article>
+<article class="card"><h3>Full-stack development</h3><p>Building front-end interfaces and the back-end services behind them.</p></article>
+<article class="card"><h3>Infrastructure operations</h3><p>Operating multi-site production hosting on self-managed hardware, from database administration to deployment and redundant storage.</p></article>
+<article class="card">
+  <h3>AI-accelerated workflows</h3>
+  <p>Leveraging coding agents, local LLMs, and automated evaluation pipelines to accelerate full-stack prototyping, debugging, refactoring, and system architecture.</p>
+</article></div></section>
+<section class="subsection"><div class="section-heading"><h2>Education &amp; credentials</h2></div><div class="compact"><article class="card"><span class="mono">Education</span><h3>B.S. in Business Information Technology</h3><p>Tennessee Tech University</p></article>
+<article class="card"><span class="mono">Leadership</span><h3>Eagle Scout</h3><p>County Veterans’ Wall project</p></article>
+<article class="card"><span class="mono">Safety</span><h3>OSHA certification</h3><p>Workplace safety</p></article></div></section></div>
+<section class="wrap resume-block" aria-labelledby="resume-heading">
+  <div class="card resume-card">
+    <div><span class="mono">PDF</span><h2 id="resume-heading">Resume</h2></div>
+    <div class="actions">
+      <a class="button resume-action" href="Zarian%20Stephens%20Resum%C3%A9%20(Updated%2011_19_2026).pdf" target="_blank" rel="noopener noreferrer">View Resume</a>
+      <a class="secondary resume-action" href="Zarian%20Stephens%20Resum%C3%A9%20(Updated%2011_19_2026).pdf" download>Download Resume</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap footer"><strong>Zarian Stephens</strong><span>Cookeville, TN</span><a href="mailto:zmichaelsteph@gmail.com">Email</a><a href="https://www.linkedin.com/in/zarian-stephens-94456221a" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="Zarian%20Stephens%20Resum%C3%A9%20(Updated%2011_19_2026).pdf" target="_blank" rel="noopener noreferrer">Resume</a><small>© 2026 Zarian Stephens</small></div></footer>
+</body>
+</html>
